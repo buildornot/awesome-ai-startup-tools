@@ -14,6 +14,7 @@ A curated list of tools, websites, and inspiration to help you decide **what to 
 
 ## 🛠️ Other Tools for Idea Discovery
 
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Trends.vc](https://trends.vc)
 - [Exploding Topics](https://explodingtopics.com)
 - [Google Trends](https://trends.google.com)
